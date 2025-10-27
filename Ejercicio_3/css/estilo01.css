@@ -1,0 +1,36 @@
+body {
+    background-color: lemonchiffon;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: darkgreen;
+}
+
+.banner {
+    width: 90%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+p {
+    font-size: 15pt;
+    color: gray;
+    text-align: justify;
+}
+
+.centrado {
+    display: flex;
+    justify-content: center;
+    gap: 5px
+}
+.centrado img {
+    width: 40%;
+    height: auto;
+}
+
+p a {
+    font-size: 18pt;
+    color: orange;
+}
